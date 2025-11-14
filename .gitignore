@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.DS_Store
+./src/settlement_va/kmain.txt
+.python-version
+hello.py
+#.gitignore
+uv.lock
+.env

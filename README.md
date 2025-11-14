@@ -1,5 +1,5 @@
 # 🧠 Settlement_VA — Agentic AI Settlement Assistant  
-### CrewAI • Multi-Agent System • Custom Tools • Knowledge Base • Python Packaging
+### CrewAI • Multi-Agent System 
 
 
 ## 📌 Overview

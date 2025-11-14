@@ -50,7 +50,7 @@ settlement_va/
 │ │ ├── custom_tool.py
 │ │ └── init.py
 │ ├── config/ # Agent/task configuration templates
-│ └── kmain.txt # Knowledge/system prompt reference
+│ 
 │
 ├── knowledge/ # Knowledge base consumed by agents
 │
@@ -63,7 +63,6 @@ settlement_va/
 │
 ├── .env # Environment variables (API keys, model settings)
 ├── README.md # Documentation (replaced by this improved version)
-├── hello.py # Sanity check script
 └── .gitignore
 ```
 
